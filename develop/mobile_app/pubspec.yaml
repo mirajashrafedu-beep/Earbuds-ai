@@ -1,0 +1,19 @@
+name: earbuds_translation
+description: Flutter Web client for AI Translation Earbuds
+publish_to: 'none'
+version: 0.1.0
+environment:
+  sdk: '>=2.18.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.0.5
+  http: ^0.13.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true

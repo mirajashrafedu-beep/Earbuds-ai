@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleDisplayName</key>
+	<string>Translation Earbuds</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>translation_earbuds</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(FLUTTER_BUILD_NAME)</string>
+	<key>CFBundleSignature</key>
+	<string>????</string>
+	<key>CFBundleVersion</key>
+	<string>$(FLUTTER_BUILD_NUMBER)</string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>UIMainStoryboardFile</key>
+	<string>Main</string>
+	<key>UIStatusBarHidden</key>
+	<false/>
+	<key>UIStatusBarStyle</key>
+	<string>UIStatusBarStyleDefault</string>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+	</array>
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>UIViewControllerBasedStatusBarAppearance</key>
+	<false/>
+	
+	<!-- Permissions -->
+	<!-- Bluetooth permissions (iOS 13.0+) -->
+	<key>NSBluetoothPeripheralUsageDescription</key>
+	<string>This app uses Bluetooth to connect to translation earbuds for real-time communication.</string>
+	<key>NSBluetoothAlwaysAndWhenInUseUsageDescription</key>
+	<string>This app uses Bluetooth to connect to translation earbuds for real-time communication.</string>
+	
+	<!-- Location permissions (required for BLE on iOS) -->
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Location is required to scan for nearby Bluetooth devices.</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>Location is required to scan for nearby Bluetooth devices.</string>
+	
+	<!-- Microphone permissions -->
+	<key>NSMicrophoneUsageDescription</key>
+	<string>This app uses your microphone to capture speech for real-time translation.</string>
+	
+	<!-- Speech recognition -->
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>This app uses speech recognition to transcribe audio for translation.</string>
+	
+	<!-- Camera (if needed for video calls) -->
+	<key>NSCameraUsageDescription</key>
+	<string>This app requests camera access for future video translation features.</string>
+	
+	<!-- Calendar/Contacts (if needed) -->
+	<key>NSCalendarsUsageDescription</key>
+	<string>This app may request calendar access for scheduling translations.</string>
+	
+	<!-- Photos -->
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>This app may request access to your photo library.</string>
+	
+	<!-- File system -->
+	<key>NSFileProvider</key>
+	<array/>
+	
+	<!-- Minimum OS version -->
+	<key>MinimumOSVersion</key>
+	<string>12.0</string>
+	
+	<!-- App Privacy -->
+	<key>NSUserTrackingUsageDescription</key>
+	<string>This app does not track users across apps or websites.</string>
+</dict>
+</plist>
